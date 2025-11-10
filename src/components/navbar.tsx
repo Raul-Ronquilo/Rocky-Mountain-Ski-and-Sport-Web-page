@@ -12,6 +12,7 @@ export default async function Navbar() {
   const navLinks = [
     { href: '/', label: 'Home' },
     { href: '/rentals', label: 'Rentals' },
+    { href: '/services', label: 'Services' },
     { href: '/contact', label: 'Contact' },
   ]
 
@@ -19,12 +20,12 @@ export default async function Navbar() {
     <nav className="w-full border-b border-gray-100 bg-white/95 backdrop-blur-sm sticky top-0 z-50 shadow-sm">
       <div className="container mx-auto px-6 py-5 flex justify-between items-center">
         <Link href="/" className="flex items-center gap-3 group">
-          <div className="bg-gradient-to-br from-cyan-500 to-blue-600 p-2 rounded-xl group-hover:scale-105 transition-transform">
+          <div className="bg-gradient-to-br from-ice-blue to-navy p-2 rounded-xl group-hover:scale-105 transition-transform">
             <Mountain className="w-7 h-7 text-white" />
           </div>
           <div className="flex flex-col">
-            <span className="text-xl font-bold text-gray-900 leading-tight">Rocky Mountain</span>
-            <span className="text-sm text-gray-600 leading-tight">Ski & Sport</span>
+            <span className="text-xl font-bold text-gray-900 leading-tight">EZ Rentals</span>
+            <span className="text-sm text-gray-600 leading-tight">Ski & Snowboard</span>
           </div>
         </Link>
         
@@ -34,10 +35,10 @@ export default async function Navbar() {
             <Link
               key={link.href}
               href={link.href}
-              className="text-gray-700 hover:text-cyan-600 font-medium transition-colors relative group"
+              className="text-gray-700 hover:text-ice-blue font-medium transition-colors relative group"
             >
               {link.label}
-              <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-cyan-600 group-hover:w-full transition-all duration-300"></span>
+              <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-ice-blue group-hover:w-full transition-all duration-300"></span>
             </Link>
           ))}
         </div>
@@ -61,7 +62,7 @@ export default async function Navbar() {
                 <Button variant="ghost" className="text-gray-700">Sign In</Button>
               </Link>
               <Link href="/rentals">
-                <Button className="bg-gradient-to-r from-orange-500 to-orange-600 hover:from-orange-600 hover:to-orange-700 text-white shadow-md hover:shadow-lg transition-all">
+                <Button className="bg-gradient-to-r from-warm-orange to-orange-600 hover:from-orange-600 hover:to-orange-700 text-white shadow-md hover:shadow-lg transition-all">
                   Book Your Gear
                 </Button>
               </Link>
@@ -82,7 +83,7 @@ export default async function Navbar() {
                 <Link
                   key={link.href}
                   href={link.href}
-                  className="text-lg font-medium text-gray-700 hover:text-cyan-600 transition-colors"
+                  className="text-lg font-medium text-gray-700 hover:text-ice-blue transition-colors"
                 >
                   {link.label}
                 </Link>
@@ -106,7 +107,7 @@ export default async function Navbar() {
                       <Button className="w-full" variant="outline">Sign In</Button>
                     </Link>
                     <Link href="/rentals">
-                      <Button className="w-full bg-gradient-to-r from-orange-500 to-orange-600 hover:from-orange-600 hover:to-orange-700 text-white">
+                      <Button className="w-full bg-gradient-to-r from-warm-orange to-orange-600 hover:from-orange-600 hover:to-orange-700 text-white">
                         Book Your Gear
                       </Button>
                     </Link>

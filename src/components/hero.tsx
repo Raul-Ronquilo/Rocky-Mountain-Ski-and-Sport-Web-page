@@ -21,13 +21,13 @@ export default function Hero() {
       <div className="relative pt-24 pb-32 sm:pt-32 sm:pb-40 lg:pt-40 lg:pb-48">
         <div className="container mx-auto px-6">
           <div className="text-center max-w-5xl mx-auto animate-fade-in">
-            <div className="inline-block mb-6 px-4 py-2 bg-cyan-500/20 backdrop-blur-sm border border-cyan-400/30 rounded-full">
-              <span className="text-cyan-200 text-sm font-medium">Colorado's Premier Rental Shop</span>
+            <div className="inline-block mb-6 px-4 py-2 bg-ice-blue/20 backdrop-blur-sm border border-ice-blue/30 rounded-full">
+              <span className="text-ice-blue text-sm font-medium">Colorado's Premier Rental Shop</span>
             </div>
             
             <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold mb-6 tracking-tight leading-tight">
               Your Ride. Your Adventure.
-              <span className="block text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-blue-400 mt-2">
+              <span className="block text-transparent bg-clip-text bg-gradient-to-r from-ice-blue to-navy mt-2">
                 Made Easy.
               </span>
             </h1>
@@ -39,7 +39,7 @@ export default function Hero() {
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
               <Link href="/rentals">
-                <Button size="lg" className="text-lg px-10 py-7 bg-gradient-to-r from-orange-500 to-orange-600 hover:from-orange-600 hover:to-orange-700 text-white border-none shadow-xl hover:shadow-2xl hover:scale-105 transition-all duration-300 group">
+                <Button size="lg" className="text-lg px-10 py-7 bg-gradient-to-r from-warm-orange to-orange-600 hover:from-orange-600 hover:to-orange-700 text-white border-none shadow-xl hover:shadow-2xl hover:scale-105 transition-all duration-300 group">
                   Book Your Gear
                   <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
                 </Button>
@@ -55,15 +55,15 @@ export default function Hero() {
             {/* Trust indicators */}
             <div className="mt-16 flex flex-wrap justify-center gap-8 text-sm text-gray-300">
               <div className="flex items-center gap-2">
-                <div className="w-2 h-2 bg-cyan-400 rounded-full"></div>
+                <div className="w-2 h-2 bg-ice-blue rounded-full"></div>
                 <span>Premium Equipment</span>
               </div>
               <div className="flex items-center gap-2">
-                <div className="w-2 h-2 bg-cyan-400 rounded-full"></div>
+                <div className="w-2 h-2 bg-ice-blue rounded-full"></div>
                 <span>Expert Fitting</span>
               </div>
               <div className="flex items-center gap-2">
-                <div className="w-2 h-2 bg-cyan-400 rounded-full"></div>
+                <div className="w-2 h-2 bg-ice-blue rounded-full"></div>
                 <span>Local Service</span>
               </div>
             </div>

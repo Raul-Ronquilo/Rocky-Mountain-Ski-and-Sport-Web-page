@@ -1,19 +1,13 @@
 import { createClient } from "../../../supabase/server";
 import Navbar from "@/components/navbar";
 import Footer from "@/components/footer";
-import { redirect } from "next/navigation";
+import AdminPasswordProtection from "@/components/AdminPasswordProtection";
 import AdminRentalsTable from "@/components/admin-rentals-table";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { DollarSign, Package, Clock, CheckCircle } from "lucide-react";
 
 export default async function AdminPage() {
   const supabase = await createClient();
-  const { data: { user } } = await supabase.auth.getUser();
-
-  // Simple auth check - in production, you'd want proper role-based access
-  if (!user) {
-    redirect('/sign-in?redirect=/admin');
-  }
 
   const { data: rentals } = await supabase
     .from('rentals')
@@ -38,10 +32,11 @@ export default async function AdminPage() {
   const totalRevenue = rentals?.reduce((sum, r) => sum + (r.total_price || 0), 0) || 0;
 
   return (
-    <div className="min-h-screen bg-gray-50">
-      <Navbar />
-      
-      <div className="container mx-auto px-4 py-12">
+    <AdminPasswordProtection>
+      <div className="min-h-screen bg-gray-50">
+        <Navbar />
+        
+        <div className="container mx-auto px-4 py-12">
         <div className="mb-8">
           <h1 className="text-4xl font-bold mb-2">Admin Dashboard</h1>
           <p className="text-gray-600">Manage your rental bookings and equipment</p>
@@ -99,9 +94,10 @@ export default async function AdminPage() {
             <AdminRentalsTable rentals={rentals || []} />
           </CardContent>
         </Card>
-      </div>
+        </div>
 
-      <Footer />
-    </div>
+        <Footer />
+      </div>
+    </AdminPasswordProtection>
   );
 }

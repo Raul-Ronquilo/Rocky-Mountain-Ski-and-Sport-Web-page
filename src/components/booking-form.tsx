@@ -152,21 +152,21 @@ export default function BookingForm({ equipment }: BookingFormProps) {
       </div>
 
       {formData.startDate && formData.endDate && (
-        <div className="bg-blue-50 p-4 rounded-lg border border-blue-200">
+        <div className="bg-ice-blue/20 p-4 rounded-lg border border-ice-blue">
           <div className="flex justify-between items-center mb-2">
             <span className="text-gray-700">Rental Duration:</span>
             <span className="font-semibold">{calculateDays()} day(s)</span>
           </div>
           <div className="flex justify-between items-center text-lg font-bold">
             <span>Total Price:</span>
-            <span className="text-blue-600">${totalPrice.toFixed(2)}</span>
+            <span className="text-navy">${totalPrice.toFixed(2)}</span>
           </div>
         </div>
       )}
 
       <Button 
         type="submit" 
-        className="w-full bg-blue-600 hover:bg-blue-700 text-lg py-6"
+        className="w-full bg-warm-orange hover:bg-orange-600 text-lg py-6"
         disabled={loading}
       >
         {loading ? 'Submitting...' : 'Submit Booking Request'}

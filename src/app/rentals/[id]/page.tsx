@@ -51,12 +51,12 @@ export default async function RentalDetailPage({ params }: { params: { id: strin
                 <div>
                   <h1 className="text-4xl font-bold mb-2">{equipment.name}</h1>
                   <div className="flex gap-2 mb-4">
-                    <Badge className="bg-blue-600">{equipment.type}</Badge>
-                    <Badge variant="outline">{equipment.size}</Badge>
+                    <Badge className="bg-navy">{equipment.type}</Badge>
+                    <Badge variant="outline" className="border-ice-blue text-ice-blue">{equipment.size}</Badge>
                   </div>
                 </div>
                 <div className="text-right">
-                  <div className="text-4xl font-bold text-blue-600">${equipment.price_per_day}</div>
+                  <div className="text-4xl font-bold text-navy">${equipment.price_per_day}</div>
                   <div className="text-gray-500">per day</div>
                 </div>
               </div>
@@ -72,19 +72,19 @@ export default async function RentalDetailPage({ params }: { params: { id: strin
                 <h3 className="text-lg font-semibold mb-4">What's Included</h3>
                 <ul className="space-y-2 text-gray-600">
                   <li className="flex items-center gap-2">
-                    <div className="w-2 h-2 bg-blue-600 rounded-full"></div>
+                    <div className="w-2 h-2 bg-ice-blue rounded-full"></div>
                     Professional equipment inspection
                   </li>
                   <li className="flex items-center gap-2">
-                    <div className="w-2 h-2 bg-blue-600 rounded-full"></div>
+                    <div className="w-2 h-2 bg-ice-blue rounded-full"></div>
                     Basic maintenance included
                   </li>
                   <li className="flex items-center gap-2">
-                    <div className="w-2 h-2 bg-blue-600 rounded-full"></div>
+                    <div className="w-2 h-2 bg-ice-blue rounded-full"></div>
                     Flexible rental periods
                   </li>
                   <li className="flex items-center gap-2">
-                    <div className="w-2 h-2 bg-blue-600 rounded-full"></div>
+                    <div className="w-2 h-2 bg-ice-blue rounded-full"></div>
                     Expert fitting assistance
                   </li>
                 </ul>

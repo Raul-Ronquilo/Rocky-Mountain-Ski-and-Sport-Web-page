@@ -27,7 +27,7 @@ export default async function Home() {
           <div className="max-w-3xl mx-auto text-center mb-20 animate-fade-in">
             <h2 className="text-4xl lg:text-5xl font-bold mb-6 text-gray-900">Your Mountain Adventure Starts Here</h2>
             <p className="text-lg text-gray-600 leading-relaxed">
-              Rocky Mountain Ski & Sport provides premium snowboard and ski equipment for riders of all levels. 
+              EZ Rentals provides premium snowboard and ski equipment for riders of all levels. 
               Whether you're hitting the park or exploring backcountry, we've got you covered with 
               top-quality gear at affordable prices.
             </p>
@@ -40,8 +40,8 @@ export default async function Home() {
               { icon: <Clock className="w-8 h-8" />, title: "Flexible Rentals", description: "Daily, weekly, or seasonal rental options" },
               { icon: <Award className="w-8 h-8" />, title: "Expert Service", description: "Knowledgeable staff to help you choose" }
             ].map((feature, index) => (
-              <div key={index} className="group text-center p-8 rounded-2xl bg-gradient-to-br from-gray-50 to-white border border-gray-100 hover:border-cyan-200 hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
-                <div className="text-cyan-600 mb-4 flex justify-center group-hover:scale-110 transition-transform">{feature.icon}</div>
+              <div key={index} className="group text-center p-8 rounded-2xl bg-gradient-to-br from-gray-50 to-white border border-gray-100 hover:border-ice-blue hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+                <div className="text-ice-blue mb-4 flex justify-center group-hover:scale-110 transition-transform">{feature.icon}</div>
                 <h3 className="text-xl font-semibold mb-3 text-gray-900">{feature.title}</h3>
                 <p className="text-gray-600 leading-relaxed">{feature.description}</p>
               </div>
@@ -73,9 +73,9 @@ export default async function Home() {
                     </div>
                     <div className="p-6">
                       <div className="flex justify-between items-start mb-2">
-                        <h3 className="text-xl font-semibold text-gray-900 group-hover:text-cyan-600 transition-colors">{item.name}</h3>
+                        <h3 className="text-xl font-semibold text-gray-900 group-hover:text-ice-blue transition-colors">{item.name}</h3>
                         <div className="text-right">
-                          <span className="text-2xl font-bold text-cyan-600">${item.price_per_day}</span>
+                          <span className="text-2xl font-bold text-navy">${item.price_per_day}</span>
                           <span className="text-sm text-gray-500 block">per day</span>
                         </div>
                       </div>
@@ -88,7 +88,7 @@ export default async function Home() {
             
             <div className="text-center">
               <Link href="/rentals">
-                <Button size="lg" className="bg-gradient-to-r from-cyan-600 to-blue-600 hover:from-cyan-700 hover:to-blue-700 text-white text-lg px-10 py-6 shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300">
+                <Button size="lg" className="bg-gradient-to-r from-ice-blue to-navy hover:from-ice-blue/90 hover:to-navy/90 text-white text-lg px-10 py-6 shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300">
                   View All Equipment
                 </Button>
               </Link>
@@ -98,15 +98,15 @@ export default async function Home() {
       )}
 
       {/* CTA Section */}
-      <section className="py-24 bg-gradient-to-r from-cyan-600 via-blue-600 to-cyan-600 text-white relative overflow-hidden">
+      <section className="py-24 bg-gradient-to-r from-ice-blue via-navy to-ice-blue text-white relative overflow-hidden">
         <div className="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHZpZXdCb3g9IjAgMCA2MCA2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48ZyBmaWxsPSJub25lIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiPjxnIGZpbGw9IiNmZmZmZmYiIGZpbGwtb3BhY2l0eT0iMC4wNSI+PHBhdGggZD0iTTM2IDE2YzAtMi4yMSAxLjc5LTQgNC00czQgMS43OSA0IDQtMS43OSA0LTQgNC00LTEuNzktNC00ek0xMiAxNmMwLTIuMjEgMS43OS00IDQtNHM0IDEuNzkgNCA0LTEuNzkgNC00IDQtNC0xLjc5LTQtNHptMCAyNGMwLTIuMjEgMS43OS00IDQtNHM0IDEuNzkgNCA0LTEuNzkgNC00IDQtNC0xLjc5LTQtNHoiLz48L2c+PC9nPjwvc3ZnPg==')] opacity-30"></div>
         <div className="container mx-auto px-6 text-center relative z-10">
           <h2 className="text-4xl lg:text-5xl font-bold mb-6">Ready to Hit the Slopes?</h2>
-          <p className="text-xl mb-10 text-cyan-50 max-w-2xl mx-auto leading-relaxed">
+          <p className="text-xl mb-10 text-white/90 max-w-2xl mx-auto leading-relaxed">
             Book your equipment today and get ready for an unforgettable mountain experience.
           </p>
           <Link href="/rentals">
-            <Button size="lg" className="text-lg px-10 py-7 bg-gradient-to-r from-orange-500 to-orange-600 hover:from-orange-600 hover:to-orange-700 text-white border-none shadow-xl hover:shadow-2xl hover:scale-105 transition-all duration-300">
+            <Button size="lg" className="text-lg px-10 py-7 bg-gradient-to-r from-warm-orange to-orange-600 hover:from-orange-600 hover:to-orange-700 text-white border-none shadow-xl hover:shadow-2xl hover:scale-105 transition-all duration-300">
               Book Now
             </Button>
           </Link>

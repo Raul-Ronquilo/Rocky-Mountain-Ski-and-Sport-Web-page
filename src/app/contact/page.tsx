@@ -24,21 +24,21 @@ export default function ContactPage() {
               
               <div className="space-y-6">
                 <div className="flex items-start gap-4">
-                  <div className="bg-blue-100 p-3 rounded-lg">
-                    <MapPin className="w-6 h-6 text-blue-600" />
+                  <div className="bg-ice-blue/20 p-3 rounded-lg">
+                    <MapPin className="w-6 h-6 text-navy" />
                   </div>
                   <div>
                     <h3 className="font-semibold mb-1">Location</h3>
                     <p className="text-gray-600">
                       123 Mountain View Drive<br />
-                      Snowville, CO 80424
+                      Breckenridge, CO 80424
                     </p>
                   </div>
                 </div>
 
                 <div className="flex items-start gap-4">
-                  <div className="bg-blue-100 p-3 rounded-lg">
-                    <Phone className="w-6 h-6 text-blue-600" />
+                  <div className="bg-ice-blue/20 p-3 rounded-lg">
+                    <Phone className="w-6 h-6 text-navy" />
                   </div>
                   <div>
                     <h3 className="font-semibold mb-1">Phone</h3>
@@ -47,8 +47,8 @@ export default function ContactPage() {
                 </div>
 
                 <div className="flex items-start gap-4">
-                  <div className="bg-blue-100 p-3 rounded-lg">
-                    <Mail className="w-6 h-6 text-blue-600" />
+                  <div className="bg-ice-blue/20 p-3 rounded-lg">
+                    <Mail className="w-6 h-6 text-navy" />
                   </div>
                   <div>
                     <h3 className="font-semibold mb-1">Email</h3>
@@ -57,8 +57,8 @@ export default function ContactPage() {
                 </div>
 
                 <div className="flex items-start gap-4">
-                  <div className="bg-blue-100 p-3 rounded-lg">
-                    <Clock className="w-6 h-6 text-blue-600" />
+                  <div className="bg-ice-blue/20 p-3 rounded-lg">
+                    <Clock className="w-6 h-6 text-navy" />
                   </div>
                   <div>
                     <h3 className="font-semibold mb-1">Hours</h3>
@@ -71,7 +71,7 @@ export default function ContactPage() {
               </div>
             </div>
 
-            <div className="bg-gradient-to-br from-blue-600 to-blue-700 rounded-xl p-8 text-white shadow-lg">
+            <div className="bg-gradient-to-br from-navy to-ice-blue rounded-xl p-8 text-white shadow-lg">
               <h3 className="text-2xl font-bold mb-4">Why Choose EZ Rentals?</h3>
               <ul className="space-y-3">
                 <li className="flex items-center gap-2">

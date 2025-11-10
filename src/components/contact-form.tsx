@@ -90,7 +90,7 @@ export default function ContactForm() {
 
       <Button 
         type="submit" 
-        className="w-full bg-blue-600 hover:bg-blue-700 text-lg py-6"
+        className="w-full bg-navy hover:bg-navy/90 text-lg py-6"
         disabled={loading}
       >
         {loading ? 'Sending...' : 'Send Message'}

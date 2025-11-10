@@ -1,8 +1,7 @@
 import { createClient } from "../../../supabase/server";
 import Navbar from "@/components/navbar";
 import Footer from "@/components/footer";
-import Link from "next/link";
-import { Badge } from "@/components/ui/badge";
+import RentalCard from "@/components/RentalCard";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 
 export default async function RentalsPage() {
@@ -39,7 +38,7 @@ export default async function RentalsPage() {
           <TabsContent value="all">
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
               {equipment?.map((item) => (
-                <EquipmentCard key={item.id} item={item} />
+                <RentalCard key={item.id} item={item} />
               ))}
             </div>
           </TabsContent>
@@ -47,7 +46,7 @@ export default async function RentalsPage() {
           <TabsContent value="snowboards">
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
               {snowboards.map((item) => (
-                <EquipmentCard key={item.id} item={item} />
+                <RentalCard key={item.id} item={item} />
               ))}
             </div>
           </TabsContent>
@@ -55,7 +54,7 @@ export default async function RentalsPage() {
           <TabsContent value="skis">
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
               {skis.map((item) => (
-                <EquipmentCard key={item.id} item={item} />
+                <RentalCard key={item.id} item={item} />
               ))}
             </div>
           </TabsContent>
@@ -70,39 +69,5 @@ export default async function RentalsPage() {
 
       <Footer />
     </div>
-  );
-}
-
-function EquipmentCard({ item }: { item: any }) {
-  return (
-    <Link href={`/rentals/${item.id}`} className="group">
-      <div className="bg-white rounded-xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
-        <div className="aspect-[4/3] overflow-hidden bg-gray-100 relative">
-          <img 
-            src={item.image_url || ''} 
-            alt={item.name}
-            className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
-          />
-          <Badge className="absolute top-4 right-4 bg-blue-600 text-white">
-            {item.type}
-          </Badge>
-        </div>
-        <div className="p-6">
-          <div className="flex justify-between items-start mb-3">
-            <h3 className="text-xl font-bold group-hover:text-blue-600 transition-colors">{item.name}</h3>
-            <div className="text-right">
-              <div className="text-2xl font-bold text-blue-600">${item.price_per_day}</div>
-              <div className="text-sm text-gray-500">per day</div>
-            </div>
-          </div>
-          <div className="flex items-center gap-2 text-gray-600 mb-3">
-            <Badge variant="outline">{item.size}</Badge>
-          </div>
-          {item.description && (
-            <p className="text-gray-600 text-sm line-clamp-2">{item.description}</p>
-          )}
-        </div>
-      </div>
-    </Link>
   );
 }

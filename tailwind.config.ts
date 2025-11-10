@@ -19,6 +19,12 @@ const config = {
     },
     extend: {
       colors: {
+        // Custom EZ Rentals palette
+        'ice-blue': '#A7C7E7',
+        'navy': '#1E3A8A',
+        'snow-white': '#F9FAFB',
+        'warm-orange': '#F97316',
+        // Keep existing shadcn/ui colors for compatibility
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
         ring: "hsl(var(--ring))",
