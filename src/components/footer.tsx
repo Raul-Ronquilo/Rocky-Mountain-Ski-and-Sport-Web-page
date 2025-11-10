@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { Mountain, MapPin, Phone, Mail, Instagram, Facebook } from 'lucide-react';
+import { MapPin, Phone, Mail, Instagram, Facebook } from 'lucide-react';
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
@@ -11,12 +11,16 @@ export default function Footer() {
           {/* Brand Column */}
           <div className="lg:col-span-1">
             <Link href="/" className="flex items-center gap-3 mb-4 group">
-              <div className="bg-gradient-to-br from-ice-blue to-navy p-2 rounded-xl group-hover:scale-105 transition-transform">
-                <Mountain className="w-6 h-6 text-white" />
+              <div className="group-hover:scale-105 transition-transform">
+                <img 
+                  src="https://dhgf5mcbrms62.cloudfront.net/118913541/header-sVxYY6/Jkw4Xjw-200x200.png" 
+                  alt="ROCKY MOUNTAIN SKI+ SPORT Logo" 
+                  className="w-10 h-10 object-contain"
+                />
               </div>
               <div className="flex flex-col">
-                <span className="text-lg font-bold text-white leading-tight">EZ Rentals</span>
-                <span className="text-sm text-gray-400 leading-tight">Ski & Snowboard</span>
+                <span className="text-lg font-bold text-white leading-tight">ROCKY MOUNTAIN</span>
+                <span className="text-sm text-gray-400 leading-tight">SKI+ SPORT</span>
               </div>
             </Link>
             <p className="text-gray-400 text-sm leading-relaxed mb-4">
@@ -61,15 +65,15 @@ export default function Footer() {
             <ul className="space-y-3">
               <li className="flex items-start gap-2 text-sm">
                 <MapPin className="w-4 h-4 text-ice-blue mt-0.5 flex-shrink-0" />
-                <span className="text-gray-400">123 Mountain View Drive<br />Breckenridge, CO 80424</span>
+                <span className="text-gray-400">1383 N Academy Blvd<br />Colorado Springs, CO 80909</span>
               </li>
               <li className="flex items-center gap-2 text-sm">
                 <Phone className="w-4 h-4 text-ice-blue flex-shrink-0" />
-                <a href="tel:5551234567" className="text-gray-400 hover:text-ice-blue transition-colors">(555) 123-4567</a>
+                <a href="tel:7193578820" className="text-gray-400 hover:text-ice-blue transition-colors">(719) 357-8820</a>
               </li>
               <li className="flex items-center gap-2 text-sm">
                 <Mail className="w-4 h-4 text-ice-blue flex-shrink-0" />
-                <a href="mailto:info@ezrentals.com" className="text-gray-400 hover:text-ice-blue transition-colors">info@ezrentals.com</a>
+                <a href="mailto:info@rockymountainskisport.com" className="text-gray-400 hover:text-ice-blue transition-colors">info@rockymountainskisport.com</a>
               </li>
             </ul>
           </div>
@@ -77,7 +81,7 @@ export default function Footer() {
 
         <div className="flex flex-col md:flex-row justify-between items-center pt-8 border-t border-gray-700">
           <div className="text-gray-400 text-sm mb-4 md:mb-0">
-            © {currentYear} EZ Rentals. All rights reserved.
+            © {currentYear} ROCKY MOUNTAIN SKI+ SPORT. All rights reserved.
           </div>
           
           <div className="flex gap-6 text-sm">

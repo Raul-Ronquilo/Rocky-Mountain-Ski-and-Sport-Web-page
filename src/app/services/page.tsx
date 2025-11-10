@@ -38,7 +38,7 @@ export default function ServicesPage() {
   ];
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-snow-white to-gray-50">
+    <div className="min-h-screen bg-gradient-to-b from-gray-100 via-gray-50 to-gray-100">
       <Navbar />
       
       <div className="container mx-auto px-4 py-16">
@@ -51,7 +51,7 @@ export default function ServicesPage() {
 
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
           {services.map((service, index) => (
-            <Card key={index} className="hover:shadow-xl transition-all duration-300 border border-gray-100 hover:border-ice-blue">
+            <Card key={index} className="hover:shadow-xl transition-all duration-300 border border-ice-blue/20 hover:border-ice-blue bg-gradient-to-br from-gray-200/90 to-ice-blue/10">
               <CardHeader>
                 <div className="text-ice-blue mb-4">{service.icon}</div>
                 <CardTitle className="text-xl">{service.title}</CardTitle>

@@ -17,17 +17,17 @@ export default async function Home() {
     .limit(3);
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-white to-gray-50">
+    <div className="min-h-screen bg-gradient-to-b from-gray-100 via-gray-50 to-gray-100">
       <Navbar />
       <Hero />
       
       {/* About Section */}
-      <section className="py-24 bg-white">
+      <section className="py-24 bg-gradient-to-b from-gray-100 to-gray-50">
         <div className="container mx-auto px-6">
           <div className="max-w-3xl mx-auto text-center mb-20 animate-fade-in">
             <h2 className="text-4xl lg:text-5xl font-bold mb-6 text-gray-900">Your Mountain Adventure Starts Here</h2>
             <p className="text-lg text-gray-600 leading-relaxed">
-              EZ Rentals provides premium snowboard and ski equipment for riders of all levels. 
+              ROCKY MOUNTAIN SKI+ SPORT provides premium snowboard and ski equipment for riders of all levels. 
               Whether you're hitting the park or exploring backcountry, we've got you covered with 
               top-quality gear at affordable prices.
             </p>
@@ -40,7 +40,7 @@ export default async function Home() {
               { icon: <Clock className="w-8 h-8" />, title: "Flexible Rentals", description: "Daily, weekly, or seasonal rental options" },
               { icon: <Award className="w-8 h-8" />, title: "Expert Service", description: "Knowledgeable staff to help you choose" }
             ].map((feature, index) => (
-              <div key={index} className="group text-center p-8 rounded-2xl bg-gradient-to-br from-gray-50 to-white border border-gray-100 hover:border-ice-blue hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+              <div key={index} className="group text-center p-8 rounded-2xl bg-gradient-to-br from-gray-200/80 via-gray-100 to-ice-blue/10 border border-ice-blue/20 hover:border-ice-blue hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
                 <div className="text-ice-blue mb-4 flex justify-center group-hover:scale-110 transition-transform">{feature.icon}</div>
                 <h3 className="text-xl font-semibold mb-3 text-gray-900">{feature.title}</h3>
                 <p className="text-gray-600 leading-relaxed">{feature.description}</p>
@@ -52,7 +52,7 @@ export default async function Home() {
 
       {/* Featured Equipment */}
       {featuredEquipment && featuredEquipment.length > 0 && (
-        <section className="py-24 bg-gradient-to-b from-gray-50 to-white">
+        <section className="py-24 bg-gradient-to-b from-gray-50 via-gray-100 to-gray-50">
           <div className="container mx-auto px-6">
             <div className="text-center mb-16">
               <h2 className="text-4xl lg:text-5xl font-bold mb-4 text-gray-900">Featured Equipment</h2>
@@ -62,7 +62,7 @@ export default async function Home() {
             <div className="grid md:grid-cols-3 gap-8 mb-12">
               {featuredEquipment.map((item) => (
                 <Link key={item.id} href={`/rentals/${item.id}`} className="group">
-                  <div className="bg-white rounded-2xl overflow-hidden border border-gray-100 hover:border-cyan-200 shadow-md hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+                  <div className="bg-gradient-to-br from-gray-200/90 to-ice-blue/10 rounded-2xl overflow-hidden border border-ice-blue/20 hover:border-ice-blue shadow-md hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
                     <div className="aspect-[4/3] overflow-hidden bg-gray-100 relative">
                       <img 
                         src={item.image_url || ''} 

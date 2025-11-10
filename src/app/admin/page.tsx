@@ -33,7 +33,7 @@ export default async function AdminPage() {
 
   return (
     <AdminPasswordProtection>
-      <div className="min-h-screen bg-gray-50">
+      <div className="min-h-screen bg-gradient-to-b from-gray-100 via-gray-50 to-gray-100">
         <Navbar />
         
         <div className="container mx-auto px-4 py-12">

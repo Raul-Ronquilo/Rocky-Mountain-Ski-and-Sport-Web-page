@@ -22,7 +22,7 @@ export default async function RentalDetailPage({ params }: { params: { id: strin
   }
 
   return (
-    <div className="min-h-screen bg-gray-50">
+    <div className="min-h-screen bg-gradient-to-b from-gray-100 via-gray-50 to-gray-100">
       <Navbar />
       
       <div className="container mx-auto px-4 py-12">
@@ -36,7 +36,7 @@ export default async function RentalDetailPage({ params }: { params: { id: strin
         <div className="grid lg:grid-cols-2 gap-12">
           {/* Equipment Details */}
           <div>
-            <div className="bg-white rounded-xl overflow-hidden shadow-lg mb-6">
+            <div className="bg-gradient-to-br from-gray-200/90 to-ice-blue/10 rounded-xl overflow-hidden shadow-lg mb-6 border border-ice-blue/10">
               <div className="aspect-[4/3] bg-gray-100">
                 <img 
                   src={equipment.image_url || ''} 
@@ -46,7 +46,7 @@ export default async function RentalDetailPage({ params }: { params: { id: strin
               </div>
             </div>
             
-            <div className="bg-white rounded-xl p-8 shadow-lg">
+            <div className="bg-gradient-to-br from-gray-200/90 to-ice-blue/10 rounded-xl p-8 shadow-lg border border-ice-blue/10">
               <div className="flex items-start justify-between mb-4">
                 <div>
                   <h1 className="text-4xl font-bold mb-2">{equipment.name}</h1>
@@ -94,7 +94,7 @@ export default async function RentalDetailPage({ params }: { params: { id: strin
 
           {/* Booking Form */}
           <div>
-            <div className="bg-white rounded-xl p-8 shadow-lg sticky top-24">
+            <div className="bg-gradient-to-br from-snow-white to-ice-blue/5 rounded-xl p-8 shadow-lg sticky top-24 border border-ice-blue/10">
               <h2 className="text-2xl font-bold mb-6">Book This Equipment</h2>
               <BookingForm equipment={equipment} />
             </div>

@@ -53,7 +53,7 @@ export default function AdminPasswordProtection({ children }: { children: React.
   }
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-snow-white to-gray-100 flex items-center justify-center p-4">
+    <div className="min-h-screen bg-gradient-to-br from-gray-100 to-gray-200 flex items-center justify-center p-4">
       <Card className="w-full max-w-md shadow-xl">
         <CardHeader className="text-center">
           <div className="mx-auto mb-4 w-12 h-12 bg-navy rounded-full flex items-center justify-center">

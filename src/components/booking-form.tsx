@@ -118,7 +118,7 @@ export default function BookingForm({ equipment }: BookingFormProps) {
           required
           value={formData.phone}
           onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-          placeholder="(555) 123-4567"
+          placeholder="(719) 357-8820"
           className="mt-1"
         />
       </div>

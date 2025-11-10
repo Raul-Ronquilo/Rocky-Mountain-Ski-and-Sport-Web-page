@@ -77,4 +77,35 @@
       transform: translateY(0);
     }
   }
+
+  /* Snowflake Animation */
+  .snowflakes {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+  }
+
+  .snowflake {
+    position: absolute;
+    top: -10px;
+    color: rgba(255, 255, 255, 0.3);
+    font-size: 1.5rem;
+    animation: snowfall linear infinite;
+    pointer-events: none;
+  }
+
+  @keyframes snowfall {
+    0% {
+      transform: translateY(0) rotate(0deg);
+      opacity: 0.3;
+    }
+    50% {
+      opacity: 0.5;
+    }
+    100% {
+      transform: translateY(100vh) rotate(360deg);
+      opacity: 0;
+    }
+  }
 }

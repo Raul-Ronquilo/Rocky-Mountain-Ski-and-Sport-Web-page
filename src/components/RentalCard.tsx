@@ -16,7 +16,7 @@ interface RentalCardProps {
 export default function RentalCard({ item }: RentalCardProps) {
   return (
     <Link href={`/rentals/${item.id}`} className="group">
-      <div className="bg-white rounded-xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 border border-gray-100">
+      <div className="bg-gradient-to-br from-gray-200/90 to-ice-blue/10 rounded-xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 border border-ice-blue/20">
         <div className="aspect-[4/3] overflow-hidden bg-gray-100 relative">
           <img 
             src={item.image_url || '/placeholder-equipment.jpg'} 

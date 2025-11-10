@@ -5,11 +5,11 @@ import { ArrowRight } from "lucide-react";
 export default function Hero() {
   return (
     <div className="relative overflow-hidden bg-gradient-to-br from-slate-900 via-cyan-900 to-slate-900 text-white">
-      {/* Background image with overlay */}
+      {/* Background image with overlay - Snow-covered mountain range */}
       <div 
         className="absolute inset-0 opacity-40"
         style={{
-          backgroundImage: 'url(https://images.unsplash.com/photo-1551524164-687a55dd1126?w=1920&q=90)',
+          backgroundImage: 'url(https://www.cpr.org/cdn-cgi/image/width=1440,quality=75,format=auto/https://wp-cpr.s3.amazonaws.com/uploads/2024/11/241111-pikes-peak-winter-snow-hv.jpg)',
           backgroundSize: 'cover',
           backgroundPosition: 'center'
         }}
@@ -39,14 +39,14 @@ export default function Hero() {
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
               <Link href="/rentals">
-                <Button size="lg" className="text-lg px-10 py-7 bg-gradient-to-r from-warm-orange to-orange-600 hover:from-orange-600 hover:to-orange-700 text-white border-none shadow-xl hover:shadow-2xl hover:scale-105 transition-all duration-300 group">
+                <Button size="lg" className="text-lg px-10 py-7 bg-gradient-to-r from-gray-200 via-gray-300 to-gray-200 hover:from-gray-300 hover:via-ice-blue/30 hover:to-gray-300 text-navy border border-ice-blue/30 shadow-xl hover:shadow-2xl hover:scale-105 transition-all duration-300 group">
                   Book Your Gear
                   <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
                 </Button>
               </Link>
               
               <Link href="/contact">
-                <Button size="lg" variant="outline" className="text-lg px-10 py-7 border-2 border-white/80 text-white hover:bg-white hover:text-slate-900 backdrop-blur-sm transition-all duration-300">
+                <Button size="lg" className="text-lg px-10 py-7 bg-gradient-to-r from-ice-blue to-navy hover:from-ice-blue/90 hover:to-navy/90 text-white border-none shadow-xl hover:shadow-2xl hover:scale-105 transition-all duration-300">
                   Visit Our Shop
                 </Button>
               </Link>
@@ -74,7 +74,7 @@ export default function Hero() {
       {/* Decorative wave with mountain ridges effect */}
       <div className="absolute bottom-0 left-0 right-0">
         <svg viewBox="0 0 1440 120" fill="none" xmlns="http://www.w3.org/2000/svg" className="w-full">
-          <path d="M0 120L60 105C120 90 240 60 360 45C480 30 600 30 720 37.5C840 45 960 60 1080 67.5C1200 75 1320 75 1380 75L1440 75V120H1380C1320 120 1200 120 1080 120C960 120 840 120 720 120C600 120 480 120 360 120C240 120 120 120 60 120H0Z" fill="white"/>
+          <path d="M0 120L60 105C120 90 240 60 360 45C480 30 600 30 720 37.5C840 45 960 60 1080 67.5C1200 75 1320 75 1380 75L1440 75V120H1380C1320 120 1200 120 1080 120C960 120 840 120 720 120C600 120 480 120 360 120C240 120 120 120 60 120H0Z" fill="#E5E7EB"/>
         </svg>
       </div>
     </div>

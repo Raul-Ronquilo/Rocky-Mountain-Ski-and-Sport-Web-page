@@ -8,8 +8,8 @@ import { ThemeProvider } from "@/components/theme-provider";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "EZ Rentals - Premium Ski & Snowboard Rentals in Colorado",
-  description: "Your Ride. Your Adventure. Made Easy. Premium snowboard and ski equipment rentals in Colorado.",
+  title: "ROCKY MOUNTAIN SKI+ SPORT - Premium Ski & Snowboard Rentals in Colorado Springs",
+  description: "Your Ride. Your Adventure. Made Easy. Premium snowboard and ski equipment rentals in Colorado Springs, CO.",
 };
 
 export default function RootLayout({
